@@ -4826,6 +4826,14 @@
     "featured": false
   },
   {
+    "name": "Tools360Pro",
+    "url": "https://tools360pro.com/",
+    "description": "156 free browser tools for images, PDFs, calculators, text and developer tasks, usable without sign-up for everyday file and number work.",
+    "category": "Productivity Tools",
+    "pricing": "Free",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Convert iPhone HEIC photos to JPG free in your browser, no upload, with batch support and original quality options.",
     "featured": false,
